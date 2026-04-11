@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DWMUC — Dein Wissen macht Umsatz Consulting | München</title>
+<meta name="description" content="DWMUC Marketing GmbH — Wir verwandeln Expertenwissen in digitale Produkte die konvertieren, skalieren und Ihre Zielgruppe elektrisieren. München.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{
+  bg:{1:'#FAFAF9',2:'#F5F4F0',3:'#EEEDEA',4:'#E5E4E0'},
+  dark:'#0F0F0F',
+  accent:{DEFAULT:'#2563EB',light:'#3B82F6',dark:'#1D4ED8'},
+  text:{1:'#0F0F0F',2:'#374151',3:'#6B7280',4:'#9CA3AF'}
+},fontFamily:{display:['Sora','sans-serif'],body:['Inter','system-ui','sans-serif']}}}}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:#FAFAF9;color:#0F0F0F;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+.label{font-family:'Sora',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#2563EB}
+
+.cta{background:#0F0F0F;color:#FAFAF9;font-family:'Sora',sans-serif;font-weight:600;font-size:14px;padding:16px 36px;border-radius:12px;border:none;cursor:pointer;transition:all .35s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.cta:hover{background:#1a1a1a;transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,0.12)}
+
+.cta-outline{background:transparent;color:#0F0F0F;font-family:'Sora',sans-serif;font-weight:600;font-size:14px;padding:15px 35px;border-radius:12px;border:1.5px solid #E5E4E0;cursor:pointer;transition:all .35s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.cta-outline:hover{border-color:#0F0F0F;background:#F5F4F0}
+
+.card{background:#fff;border:1px solid #EEEDEA;border-radius:20px;padding:40px;transition:all .4s cubic-bezier(.25,.46,.45,.94)}
+.card:hover{border-color:#D1D0CC;transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.06)}
+
+.icon-box{width:52px;height:52px;border-radius:14px;background:#EFF6FF;display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl bg-bg-1/80 border-b border-bg-4/50">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="#" class="font-display text-base font-bold tracking-tight text-dark">DWMUC<span class="text-accent ml-0.5 text-xs font-semibold align-super">®</span></a>
+    <div class="hidden sm:flex items-center gap-8">
+      <a href="#leistungen" class="text-sm text-text-3 hover:text-dark transition-colors font-medium">Leistungen</a>
+      <a href="#ueber" class="text-sm text-text-3 hover:text-dark transition-colors font-medium">Über uns</a>
+      <a href="#kontakt" class="text-sm text-text-3 hover:text-dark transition-colors font-medium">Kontakt</a>
+    </div>
+    <a href="mailto:dominikwrana@icloud.com" class="cta text-xs py-2.5 px-5">Gespräch buchen</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="pt-32 pb-20 lg:pt-40 lg:pb-28">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="rv mb-5">
+      <span class="label">Marketing Consulting · München</span>
+    </div>
+    <h1 class="rv font-display text-4xl sm:text-5xl lg:text-[68px] font-extrabold tracking-[-0.03em] leading-[1.05] text-dark mb-6 max-w-4xl">
+      Dein Wissen.<br><span class="text-accent">Dein Umsatz.</span>
+    </h1>
+    <p class="rv text-lg lg:text-xl text-text-2 max-w-xl leading-relaxed mb-10" style="font-weight:400">
+      Du bist Experte. Wir machen daraus Umsatz — mit digitalen Produkten die konvertieren, skalieren und deine Zielgruppe elektrisieren.
+    </p>
+    <div class="rv flex flex-wrap gap-4">
+      <a href="mailto:dominikwrana@icloud.com" class="cta">Kostenloses Erstgespräch</a>
+      <a href="#leistungen" class="cta-outline">Was wir machen</a>
+    </div>
+    <div class="rv mt-16 pt-8 border-t border-bg-4 grid grid-cols-3 gap-8 max-w-md">
+      <div>
+        <span class="font-display text-3xl lg:text-4xl font-bold text-dark">50+</span>
+        <p class="text-xs text-text-4 mt-1 font-medium">Projekte</p>
+      </div>
+      <div>
+        <span class="font-display text-3xl lg:text-4xl font-bold text-dark">München</span>
+        <p class="text-xs text-text-4 mt-1 font-medium">Standort</p>
+      </div>
+      <div>
+        <span class="font-display text-3xl lg:text-4xl font-bold text-accent">100%</span>
+        <p class="text-xs text-text-4 mt-1 font-medium">Fokus auf Ergebnisse</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section id="leistungen" class="py-24 lg:py-32 bg-bg-2">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="mb-14 rv">
+      <span class="label">Leistungen</span>
+      <h2 class="font-display text-3xl lg:text-5xl font-bold tracking-tight mt-4 text-dark">Von der Idee<br>zum digitalen Produkt.</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card rv">
+        <div class="icon-box mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3 class="font-display text-lg font-bold mb-2">Digitale Strategie</h3>
+        <p class="text-sm text-text-3 leading-relaxed">Von der Zielgruppen-Analyse bis zur Go-to-Market Strategie — wir entwickeln den Fahrplan für dein digitales Wachstum.</p>
+      </div>
+      <div class="card rv">
+        <div class="icon-box mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3 class="font-display text-lg font-bold mb-2">Landing Pages & Funnels</h3>
+        <p class="text-sm text-text-3 leading-relaxed">Conversion-optimierte Seiten die verkaufen. Kein Baukasten — eigener Code, eigenes System.</p>
+      </div>
+      <div class="card rv">
+        <div class="icon-box mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3 class="font-display text-lg font-bold mb-2">Performance Marketing</h3>
+        <p class="text-sm text-text-3 leading-relaxed">Paid Ads, SEO, Content — wir bringen qualifizierten Traffic auf deine digitalen Produkte.</p>
+      </div>
+      <div class="card rv">
+        <div class="icon-box mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <h3 class="font-display text-lg font-bold mb-2">E-Mail Marketing</h3>
+        <p class="text-sm text-text-3 leading-relaxed">Automatisierte Sequenzen die aus Leads zahlende Kunden machen. Persönlich, relevant, effektiv.</p>
+      </div>
+      <div class="card rv">
+        <div class="icon-box mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        </div>
+        <h3 class="font-display text-lg font-bold mb-2">Online-Kurse & Produkte</h3>
+        <p class="text-sm text-text-3 leading-relaxed">Dein Wissen als skalierbares Produkt. Konzeption, Aufbau und Launch deines digitalen Angebots.</p>
+      </div>
+      <div class="card rv">
+        <div class="icon-box mb-5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.5"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+        </div>
+        <h3 class="font-display text-lg font-bold mb-2">Community Building</h3>
+        <p class="text-sm text-text-3 leading-relaxed">Aufbau einer engagierten Community rund um deine Expertise. Reichweite die bleibt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÜBER UNS -->
+<section id="ueber" class="py-24 lg:py-32">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="rv">
+        <span class="label">Über DWMUC</span>
+        <h2 class="font-display text-3xl lg:text-4xl font-bold tracking-tight mt-4 text-dark mb-6">Dein Wissen macht<br>Umsatz Consulting.</h2>
+        <p class="text-text-2 leading-relaxed mb-4">Wir sind überzeugt: Jeder Experte hat Wissen, das anderen Menschen und Unternehmen weiterhilft. Unser Job ist es, dieses Wissen in ein digitales Produkt zu verwandeln — eines das konvertiert, skaliert und begeistert.</p>
+        <p class="text-text-3 leading-relaxed mb-8">Von München aus arbeiten wir mit Beratern, Coaches und Fachexperten zusammen, die ihren Umsatz digital steigern wollen. Ohne Baukasten, ohne Grenzen.</p>
+        <div class="flex gap-6">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="text-sm font-medium text-text-2">Strategie-First</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-accent/10 flex items-center justify-center">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <span class="text-sm font-medium text-text-2">Ergebnis-fokussiert</span>
+          </div>
+        </div>
+      </div>
+      <div class="rv rounded-2xl overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80" alt="DWMUC Team" class="w-full aspect-[4/3] object-cover" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="py-24 lg:py-32 bg-dark text-white">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <div class="rv">
+      <span class="label" style="color:#60A5FA">Bereit?</span>
+      <h2 class="font-display text-3xl lg:text-5xl font-bold tracking-tight mt-4 mb-6">Lass uns über dein<br>Projekt sprechen.</h2>
+      <p class="text-zinc-400 mb-10 max-w-lg mx-auto">Kostenloses Erstgespräch — wir schauen uns an wo du stehst und wie wir dein Wissen in Umsatz verwandeln.</p>
+      <div class="flex flex-wrap gap-4 justify-center mb-12">
+        <a href="mailto:dominikwrana@icloud.com" class="cta" style="background:#2563EB;color:#fff">Erstgespräch buchen</a>
+        <a href="https://wa.me/4915140008869" target="_blank" class="cta-outline" style="border-color:rgba(255,255,255,0.15);color:#fff">WhatsApp</a>
+      </div>
+      <div class="flex flex-col sm:flex-row justify-center gap-8 text-sm text-zinc-500">
+        <div>
+          <p class="text-zinc-400 font-medium">Email</p>
+          <a href="mailto:dominikwrana@icloud.com" class="hover:text-white transition-colors">dominikwrana@icloud.com</a>
+        </div>
+        <div>
+          <p class="text-zinc-400 font-medium">Telefon</p>
+          <a href="tel:+4915140008869" class="hover:text-white transition-colors">+49 151 4000 8869</a>
+        </div>
+        <div>
+          <p class="text-zinc-400 font-medium">Standort</p>
+          <span>München, Deutschland</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark border-t border-white/5 py-8">
+  <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+    <p class="text-xs text-zinc-600">&copy; 2026 DWMUC Marketing GmbH · München</p>
+    <p class="text-xs text-zinc-700">Impressum · Datenschutz</p>
+  </div>
+</footer>
+
+<script>
+gsap.registerPlugin(ScrollTrigger);
+document.querySelectorAll('.rv').forEach(el => {
+  el.style.opacity = '1';
+  el.style.visibility = 'visible';
+  gsap.fromTo(el, {y: 30}, {y: 0, duration: 0.8, ease: 'power3.out',
+    scrollTrigger: {trigger: el, start: 'top 92%', once: true}
+  });
+});
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {e.preventDefault(); document.querySelector(a.getAttribute('href'))?.scrollIntoView({behavior:'smooth'});});
+});
+</script>
+</body>
+</html>
